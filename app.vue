@@ -81,7 +81,7 @@ onMounted(() => {
         href="https://github.com/danielroe/nuxt-vercel-isr"
         class="source"
       >
-        <LogoGithub />
+        <!-- <LogoGithub /> -->
         Source
       </NuxtLink>
     </footer>
